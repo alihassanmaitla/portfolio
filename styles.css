@@ -16,3 +16,18 @@
 @media(max-width:900px){.primary-nav{gap:16px}.hero{grid-template-columns:1fr .8fr}.hero h1{font-size:58px}.about-grid,.education-grid{gap:45px}.green-bytes{grid-template-columns:130px 1fr;gap:25px}.gb-symbol{width:115px;height:115px}.timeline-item{grid-template-columns:150px 1fr}}
 @media(max-width:700px){.section-shell,.nav-wrap{width:min(100% - 36px,560px)}.site-header{height:68px}.menu-toggle{display:block}.primary-nav{display:none;position:absolute;top:68px;left:0;right:0;padding:18px;background:#101b25;border-bottom:1px solid rgba(115,199,160,.2);flex-direction:column;align-items:stretch;gap:0}.primary-nav.open{display:flex}.primary-nav a{padding:12px 8px}.primary-nav .nav-cta{margin-top:8px;text-align:center}.hero{display:flex;flex-direction:column;align-items:stretch;padding-top:52px;padding-bottom:85px;min-height:0}.hero-copy{padding:0}.hero h1{font-size:clamp(48px,13vw,68px)}.hero-lede{font-size:14px}.hero-visual{min-height:390px;margin-top:20px}.portrait-frame{height:370px;width:280px}.portrait-note{left:-20px;bottom:20px}.label-top{right:0;top:35px}.label-bottom{right:0;bottom:35px}.scroll-cue{bottom:22px}.strip-inner{min-height:90px;gap:13px}.strip-inner p{font-size:16px}.strip-label{font-size:8px;white-space:nowrap}.strip-symbol{display:none}.section{padding:75px 0}.about-grid,.education-grid{grid-template-columns:1fr;gap:25px}.section-heading h2{font-size:39px}.about-copy .large-copy{font-size:19px}.values-row{grid-template-columns:repeat(2,1fr);row-gap:16px}.timeline{margin-top:40px}.timeline-item{grid-template-columns:1fr;gap:12px;padding-left:25px;padding-bottom:38px}.timeline-meta{flex-direction:row;gap:15px}.timeline-content h3{font-size:19px}.impact-grid,.project-grid,.skills-grid{grid-template-columns:1fr}.impact-topline{gap:18px}.impact-big{font-size:38px}.impact-card{min-height:0}.movement-panel{grid-template-columns:1fr;gap:15px;padding:23px}.green-bytes{grid-template-columns:1fr;padding:25px;gap:20px}.gb-symbol{width:90px;height:90px;font-size:30px}.summit-row{grid-template-columns:90px 1fr 15px;gap:12px}.summit-date{font-size:23px}.summit-row h3{font-size:15px}.concepts{grid-template-columns:1fr;gap:15px}.awards-grid{grid-template-columns:1fr}.award-card{min-height:0}.education-card{padding:20px}.footer-inner{flex-direction:column;text-align:center}.contact-section{padding:78px 0}.contact-inner h2{font-size:43px}.contact-details{gap:12px 20px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+/* Personal portrait */
+.portrait-placeholder.portrait-photo-wrap {
+  display: block;
+  background: #152631;
+}
+.portrait-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 24%;
+  border-radius: inherit;
+}

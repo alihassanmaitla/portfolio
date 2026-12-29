@@ -39,3 +39,8 @@ The hero currently uses a designed initials placeholder, not a fabricated portra
 
 ## Accuracy notes
 The project concepts section is explicitly labelled as ideas in development. It does not claim that proposed concepts are launched software or deployed tools. The contact form has intentionally been replaced with a direct email link because a static GitHub Pages site cannot securely process form submissions without a third-party service.
+
+
+## Personal portrait added
+The selected portrait is saved as `assets/profile.webp` and is already connected in `index.html`.
+When updating GitHub Pages, upload the complete `assets` folder as well as `index.html`, `styles.css`, and `script.js`. Keep the folder name and file name exactly as shown.
