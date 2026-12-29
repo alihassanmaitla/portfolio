@@ -31,3 +31,8 @@
   object-position: center 24%;
   border-radius: inherit;
 }
+.award-foot a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
